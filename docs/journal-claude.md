@@ -53,6 +53,14 @@ Migrations Supabase appliquées à la main par Mikael : `0008_stop_photos.sql`, 
 - Les liens de connexion ne peuvent être envoyés qu'à l'adresse de Mikael (Resend avec `onboarding@resend.dev`) ; des comptes séparés demanderaient un nom de domaine vérifié chez Resend (ou Brevo) ou l'ajout d'une connexion par mot de passe.
 - Vidéo tuto « Se connecter à Carnet de route » (1 min 16, MP4 format téléphone, écrans du mode démonstration, adresse fictive papa@exemple.fr) fabriquée et remise à Mikael ; elle n'est pas dans le dépôt.
 
+## Roadbook Marrakech avril 2027 (30 novembre 2026)
+
+- Fichiers à importer (Mes voyages → Importer) : `docs/voyages/marrakech-avril-2027.json` (option B, 10 au 16 avril, 6 nuits) et `docs/voyages/marrakech-avril-2027-option-c.json` (option C, 10 au 17 avril, 7 nuits, version finale). Connecteur Carnet de route absent de la session, d'où l'import.
+- Vérifié : fiche France Diplomatie du 18/11/2026 (pas de location de voiture), GPS OpenStreetMap, horaires Majorelle et musées de la Fondation nationale des musées, identité Dar des Arts = Riad Le Clos des Arts (même fiche Expedia).
+- Alerte : leclosdesarts.com redirige vers un site de jeux ; riaddarnajat.com affiche une plateforme d'annonces.
+- Heure : le Maroc est en GMT toute l'année depuis fin 2026 (tzdata 2026e), soit 2 h de moins que la France en avril 2027.
+- Limite de l'appli constatée : une étape fournie avec ses coordonnées GPS prend le fuseau du voyage, même si elle est dans un autre pays ; les étapes à Toulouse sont donc laissées sans GPS pour être géocodées avec leur propre fuseau.
+
 ## Points ouverts
 
 - Import de fichier : texte libre et formats inhabituels non convertis (passer par Claude avec le connecteur) ; pas de checklist, budget ni visa à l'import ; un horaire « 09:00-11:00 » ne garde que le début. Envoyer à Claude tout fichier non reconnu pour ajouter son format.

@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "itinerary",
   "trip": {
-    "name": "Marrakech - avril 2027 (option C, 7 nuits)",
+    "name": "Marrakech - avril 2027 (option C, 7 nuits, du 10 au 17 avril)",
     "countries": [
       "Maroc"
     ],
@@ -34,7 +34,7 @@
   "days": [
     {
       "day": 1,
-      "title": "Toulouse - Marrakech, première soirée sur Jemaa el-Fna",
+      "title": "Samedi 10 avril - Toulouse - Marrakech, première soirée sur Jemaa el-Fna",
       "note": "Vols directs Toulouse-Marrakech chez Ryanair, easyJet et Royal Air Maroc (environ 2 h 40). Horaire ci-dessous indicatif. Pas de voiture de location : France Diplomatie juge la circulation dangereuse (infractions, animaux, grands taxis et cars) ; médina à pied, taxis officiels, chauffeur pour les excursions.",
       "stops": [
         {
@@ -43,13 +43,11 @@
           "place": {
             "name": "Aéroport Toulouse-Blagnac",
             "city": "Blagnac",
-            "country": "France",
-            "lat": 43.63,
-            "lon": 1.3608
+            "country": "France"
           },
           "startTime": "10:00",
           "durationMin": 160,
-          "note": "Horaire à confirmer selon la compagnie. Le Maroc a 1 h de moins que la France en avril (à vérifier).",
+          "note": "Heure de France, à remplacer par le vol réservé. Le Maroc a 2 h de moins que la France en avril 2027 : il est passé à l'heure GMT toute l'année fin 2026 (base horaire IANA 2026e).",
           "transport": "plane"
         },
         {
@@ -62,9 +60,9 @@
             "lat": 31.6059,
             "lon": -8.0325
           },
-          "startTime": "11:40",
+          "startTime": "10:40",
           "durationMin": 45,
-          "note": "Transfert du riad (offert sous conditions chez Dar Najat, sinon environ 18 € par trajet), ou taxi prépayé au comptoir officiel « kech.cab » des arrivées. Ignorer les rabatteurs. Bus 19 : environ 30 MAD."
+          "note": "Heure du Maroc (12 h 40 en France). Transfert du riad (offert sous conditions chez Dar Najat, sinon environ 18 € par trajet), ou taxi prépayé au comptoir officiel « kech.cab » des arrivées. Ignorer les rabatteurs. Bus 19 : environ 30 MAD."
         },
         {
           "title": "Installation au riad",
@@ -76,7 +74,7 @@
             "lat": 31.6241,
             "lon": -7.9834
           },
-          "startTime": "13:00",
+          "startTime": "12:00",
           "durationMin": 60,
           "note": "Dar Najat : 18 Derb Lalla Chacha (point GPS = la ruelle). Alternative : Le Clos des Arts, 50 Riad Zitoune Jdid, Derb Tbib, à 100 m. Attention : leclosdesarts.com redirige vers un site de jeux et riaddarnajat.com affiche une plateforme d'annonces : réserver par téléphone, e-mail confirmé ou une plateforme connue, jamais par ces liens."
         },
@@ -112,7 +110,7 @@
     },
     {
       "day": 2,
-      "title": "Médina sud : Koutoubia, tombeaux saadiens, palais",
+      "title": "Dimanche 11 avril - Médina sud : Koutoubia, tombeaux saadiens, palais",
       "note": "Journée à pied. Tarifs relevés en 2024-2025, à confirmer sur place (environ 70 à 100 MAD par monument).",
       "stops": [
         {
@@ -217,7 +215,7 @@
     },
     {
       "day": 3,
-      "title": "Médina nord : médersa, souks et hammam",
+      "title": "Lundi 12 avril - Médina nord : médersa, souks et hammam",
       "note": "Dar el Bacha est fermé le lundi (confirmé par la Fondation nationale des musées) : il est placé au jour 6.",
       "stops": [
         {
@@ -322,7 +320,7 @@
     },
     {
       "day": 4,
-      "title": "Vallée de l'Ourika et contreforts de l'Atlas",
+      "title": "Mardi 13 avril - Vallée de l'Ourika et contreforts de l'Atlas",
       "note": "Excursion avec chauffeur privé ou petit groupe (6 à 8 h aller-retour). Pas de conduite soi-même sur les routes de montagne. Crues soudaines possibles après un orage : écouter le chauffeur et ne pas rester au fond de l'oued si le temps se gâte. Prévoir une veste, il fait plus frais en altitude.",
       "stops": [
         {
@@ -385,7 +383,7 @@
     },
     {
       "day": 5,
-      "title": "Excursion à Essaouira",
+      "title": "Mercredi 14 avril - Excursion à Essaouira",
       "note": "Environ 3 h de route dans chaque sens : longue journée, avec chauffeur privé ou excursion organisée. Si le budget est serré, c'est la journée à supprimer (remplacer par les jardins de l'Agdal et un cours de cuisine). Vent fréquent : prévoir un coupe-vent.",
       "stops": [
         {
@@ -488,7 +486,7 @@
     },
     {
       "day": 6,
-      "title": "Jardins et musées : Majorelle, Dar el Bacha, Ménara",
+      "title": "Jeudi 15 avril - Jardins et musées : Majorelle, Dar el Bacha, Ménara",
       "note": "Jardin Majorelle : billets en ligne uniquement, avec créneau horaire, à réserver plusieurs jours avant. Le musée Yves Saint Laurent est un billet à part (combiné possible).",
       "stops": [
         {
@@ -562,7 +560,7 @@
           "note": "Bassin et pavillon avec l'Atlas en fond par temps clair. Aller-retour en petit taxi (exiger le compteur)."
         },
         {
-          "title": "Dîner d'adieu",
+          "title": "Dîner en médina",
           "kind": "point",
           "place": {
             "name": "Place Jemaa el-Fna",
@@ -593,7 +591,7 @@
     },
     {
       "day": 7,
-      "title": "Musées de la médina et coucher de soleil à Agafay",
+      "title": "Vendredi 16 avril - Musées de la médina et coucher de soleil à Agafay",
       "note": "Journée en plus de l'option C, plus calme. Vendredi : grande prière vers midi, certaines boutiques ferment en début d'après-midi.",
       "stops": [
         {
@@ -650,7 +648,7 @@
           },
           "startTime": "16:30",
           "durationMin": 240,
-          "note": "Désert de pierres à environ 45 min de Marrakech, vue sur l'Atlas. Sortie avec chauffeur ou camp qui organise le transfert (balade à dromadaire ou dîner en option). Retour de nuit avec un chauffeur professionnel uniquement. Prix total à fixer avant."
+          "note": "Désert de pierres à environ 45 min de Marrakech, vue sur l'Atlas. Sortie avec chauffeur ou camp qui organise le transfert (dîner d'adieu au camp, balade à dromadaire en option). Retour de nuit avec un chauffeur professionnel uniquement. Prix total à fixer avant."
         },
         {
           "title": "Nuit au riad",
@@ -670,7 +668,7 @@
     },
     {
       "day": 8,
-      "title": "Dernière matinée et retour à Toulouse",
+      "title": "Samedi 17 avril - Dernière matinée et retour à Toulouse",
       "note": "Horaires de vol à remplacer par le vol réservé. Arriver à l'aéroport 2 h avant le départ.",
       "stops": [
         {
@@ -713,7 +711,7 @@
           },
           "startTime": "14:00",
           "durationMin": 160,
-          "note": "Horaire indicatif.",
+          "note": "Heure du Maroc, indicative (16 h en France).",
           "transport": "plane"
         },
         {
@@ -722,13 +720,11 @@
           "place": {
             "name": "Aéroport Toulouse-Blagnac",
             "city": "Blagnac",
-            "country": "France",
-            "lat": 43.63,
-            "lon": 1.3608
+            "country": "France"
           },
-          "startTime": "17:40",
+          "startTime": "18:40",
           "durationMin": 30,
-          "note": "Heure de France."
+          "note": "Heure de France (vol de 2 h 40 + 2 h de décalage)."
         }
       ]
     }
@@ -796,7 +792,7 @@
     },
     {
       "category": "before_departure",
-      "label": "Vérifier l'heure légale au Maroc en avril 2027 et le décalage avec la France",
+      "label": "Décalage horaire : 2 h de moins au Maroc qu'en France en avril 2027 ; vérifier les heures locales sur les billets",
       "daysBeforeDeparture": 7
     },
     {

@@ -43,13 +43,11 @@
           "place": {
             "name": "Aéroport Toulouse-Blagnac",
             "city": "Blagnac",
-            "country": "France",
-            "lat": 43.63,
-            "lon": 1.3608
+            "country": "France"
           },
           "startTime": "10:00",
           "durationMin": 160,
-          "note": "Horaire à confirmer selon la compagnie. Le Maroc a 1 h de moins que la France en avril (à vérifier).",
+          "note": "Heure de France, à remplacer par le vol réservé. Le Maroc a 2 h de moins que la France en avril 2027 : il est passé à l'heure GMT toute l'année fin 2026 (base horaire IANA 2026e).",
           "transport": "plane"
         },
         {
@@ -62,9 +60,9 @@
             "lat": 31.6059,
             "lon": -8.0325
           },
-          "startTime": "11:40",
+          "startTime": "10:40",
           "durationMin": 45,
-          "note": "Transfert du riad (offert sous conditions chez Dar Najat, sinon environ 18 € par trajet), ou taxi prépayé au comptoir officiel « kech.cab » des arrivées. Ignorer les rabatteurs. Bus 19 : environ 30 MAD."
+          "note": "Heure du Maroc (12 h 40 en France). Transfert du riad (offert sous conditions chez Dar Najat, sinon environ 18 € par trajet), ou taxi prépayé au comptoir officiel « kech.cab » des arrivées. Ignorer les rabatteurs. Bus 19 : environ 30 MAD."
         },
         {
           "title": "Installation au riad",
@@ -76,7 +74,7 @@
             "lat": 31.6241,
             "lon": -7.9834
           },
-          "startTime": "13:00",
+          "startTime": "12:00",
           "durationMin": 60,
           "note": "Dar Najat : 18 Derb Lalla Chacha (point GPS = la ruelle). Alternative : Le Clos des Arts, 50 Riad Zitoune Jdid, Derb Tbib, à 100 m. Attention : leclosdesarts.com redirige vers un site de jeux et riaddarnajat.com affiche une plateforme d'annonces : réserver par téléphone, e-mail confirmé ou une plateforme connue, jamais par ces liens."
         },
@@ -636,7 +634,7 @@
           },
           "startTime": "14:00",
           "durationMin": 160,
-          "note": "Horaire indicatif.",
+          "note": "Heure du Maroc, indicative (16 h en France).",
           "transport": "plane"
         },
         {
@@ -645,13 +643,11 @@
           "place": {
             "name": "Aéroport Toulouse-Blagnac",
             "city": "Blagnac",
-            "country": "France",
-            "lat": 43.63,
-            "lon": 1.3608
+            "country": "France"
           },
-          "startTime": "17:40",
+          "startTime": "18:40",
           "durationMin": 30,
-          "note": "Heure de France."
+          "note": "Heure de France (vol de 2 h 40 + 2 h de décalage)."
         }
       ]
     }
@@ -714,7 +710,7 @@
     },
     {
       "category": "before_departure",
-      "label": "Vérifier l'heure légale au Maroc en avril 2027 et le décalage avec la France",
+      "label": "Décalage horaire : 2 h de moins au Maroc qu'en France en avril 2027 ; vérifier les heures locales sur les billets",
       "daysBeforeDeparture": 7
     },
     {
