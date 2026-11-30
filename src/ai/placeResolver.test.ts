@@ -135,4 +135,15 @@ describe('coordonnées fournies par l’IA', () => {
     expect(s.calls.map((c) => c.q)).toEqual(['C sans coordonnées, Funchal, Portugal']);
     expect(s.calls[0].focus).toEqual({ lat: 32.655, lon: -16.915 });
   });
+
+  it('fuseau déduit des coordonnées, pas du voyage (aéroport de départ à l’étranger)', async () => {
+    const s = service(async () => []);
+    const places = [
+      { name: 'Aéroport Toulouse-Blagnac', city: 'Toulouse', country: 'France', lat: 43.63, lon: 1.36 },
+      { name: 'Jemaa el-Fna', city: 'Marrakech', country: 'Maroc', lat: 31.63, lon: -8.01 },
+    ];
+    const r = await resolvePlaces(places, { routing: s.routing, timezone: 'Africa/Casablanca' });
+    expect(r[0].timezone).toBe('Europe/Paris');
+    expect(r[1].timezone).toBe('Africa/Casablanca');
+  });
 });

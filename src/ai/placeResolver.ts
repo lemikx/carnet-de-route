@@ -1,3 +1,4 @@
+import tzlookup from 'tz-lookup';
 import { RoutingError, type GeocodeResult, type LatLon, type RoutingService } from '../routing/RoutingService';
 import type { ItineraryPlace } from './types';
 
@@ -29,6 +30,11 @@ const median = (xs: number[]) => {
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 };
 
+// Fuseau déduit des coordonnées ; chaîne vide si la bibliothèque échoue.
+const tzAt = (lat: number, lon: number): string => {
+  try { return tzlookup(lat, lon) || ''; } catch { return ''; }
+};
+
 const UNAVAILABLE: ResolvedPlace = { status: 'unavailable', lat: null, lon: null, timezone: null, label: null };
 const NOT_FOUND: ResolvedPlace = { status: 'not_found', lat: null, lon: null, timezone: null, label: null };
 
@@ -39,7 +45,7 @@ export async function resolvePlaces(
   // Coordonnées fournies par l'IA : utilisées telles quelles, sans recherche d'adresse.
   const given: (ResolvedPlace | null)[] = places.map((p) =>
     typeof p.lat === 'number' && typeof p.lon === 'number'
-      ? { status: 'ok', lat: p.lat, lon: p.lon, timezone: deps.timezone ?? null, label: p.name }
+      ? { status: 'ok', lat: p.lat, lon: p.lon, timezone: tzAt(p.lat, p.lon) || deps.timezone || null, label: p.name }
       : null);
   const size = Math.min(deps.concurrency ?? BATCH, BATCH);
   const queryOf = (p: ItineraryPlace) => [p.name, p.city, p.country].map((s) => s.trim()).filter(Boolean).join(', ');
@@ -86,7 +92,7 @@ export async function resolvePlaces(
   // Lieux trop éloignés des autres : on cherche un meilleur candidat près du centre ; à défaut, on les signale
   // sans coordonnées, sauf si le pays demandé figure dans l'adresse trouvée (ex. aéroport de départ à l'étranger).
   const placed = [...given.filter((g): g is ResolvedPlace => g !== null), ...results.values()].filter((r) => r.status === 'ok');
-  // Fuseau des lieux à coordonnées données : celui du voyage, sinon celui d'un lieu trouvé par recherche.
+  // Fuseau des lieux à coordonnées données si tz-lookup n'a rien donné : celui du voyage, sinon celui d'un lieu trouvé par recherche.
   const fallbackTz = deps.timezone ?? [...results.values()].find((r) => r.timezone)?.timezone ?? null;
   given.forEach((g, i) => { if (g && !g.timezone) given[i] = { ...g, timezone: fallbackTz }; });
   if (placed.length >= 2) {
