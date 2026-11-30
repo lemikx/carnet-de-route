@@ -1,0 +1,912 @@
+{
+  "v": 1,
+  "kind": "itinerary",
+  "trip": {
+    "name": "Marrakech - avril 2027 (option C, 7 nuits)",
+    "countries": [
+      "Maroc"
+    ],
+    "currency": "MAD",
+    "visa": {
+      "required": false,
+      "type": "Aucun visa pour un séjour touristique de moins de 90 jours (passeport français)",
+      "processingDaysMin": null,
+      "processingDaysMax": null,
+      "officialUrl": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maroc/",
+      "notes": "Fiche France Diplomatie du 18/11/2026 : passeport valide pour tout le séjour, billet retour et moyens de subsistance à présenter, vérifier le tampon d'entrée. Marrakech, Ourika et Essaouira hors zones rouge et jaune ; vigilance dans les lieux publics, vols à l'arraché à Marrakech, taxis officiels, fausses agences qui demandent une empreinte bancaire. Pas de conduite de nuit. S'inscrire sur Ariane."
+    },
+    "bestPeriod": {
+      "text": "Avril est une très bonne période : environ 23 °C le jour et 9 °C la nuit à Marrakech, 9 à 11 h de soleil, peu de pluie. Essaouira est plus fraîche et venteuse (eau vers 18 °C). Les dates tombent pendant les vacances de printemps zone C (3 au 19 avril 2027, à confirmer) : vols plus chers, réserver tôt.",
+      "goodMonths": [
+        3,
+        4,
+        5,
+        10,
+        11
+      ],
+      "avoidMonths": [
+        7,
+        8
+      ]
+    },
+    "timezone": "Africa/Casablanca"
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Toulouse - Marrakech, première soirée sur Jemaa el-Fna",
+      "note": "Vols directs Toulouse-Marrakech chez Ryanair, easyJet et Royal Air Maroc (environ 2 h 40). Horaire ci-dessous indicatif. Pas de voiture de location : France Diplomatie juge la circulation dangereuse (infractions, animaux, grands taxis et cars) ; médina à pied, taxis officiels, chauffeur pour les excursions.",
+      "stops": [
+        {
+          "title": "Vol Toulouse - Marrakech",
+          "kind": "point",
+          "place": {
+            "name": "Aéroport Toulouse-Blagnac",
+            "city": "Blagnac",
+            "country": "France",
+            "lat": 43.63,
+            "lon": 1.3608
+          },
+          "startTime": "10:00",
+          "durationMin": 160,
+          "note": "Horaire à confirmer selon la compagnie. Le Maroc a 1 h de moins que la France en avril (à vérifier).",
+          "transport": "plane"
+        },
+        {
+          "title": "Arrivée et transfert vers la médina",
+          "kind": "point",
+          "place": {
+            "name": "Aéroport Marrakech-Ménara",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6059,
+            "lon": -8.0325
+          },
+          "startTime": "11:40",
+          "durationMin": 45,
+          "note": "Transfert du riad (offert sous conditions chez Dar Najat, sinon environ 18 € par trajet), ou taxi prépayé au comptoir officiel « kech.cab » des arrivées. Ignorer les rabatteurs. Bus 19 : environ 30 MAD."
+        },
+        {
+          "title": "Installation au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "13:00",
+          "durationMin": 60,
+          "note": "Dar Najat : 18 Derb Lalla Chacha (point GPS = la ruelle). Alternative : Le Clos des Arts, 50 Riad Zitoune Jdid, Derb Tbib, à 100 m. Attention : leclosdesarts.com redirige vers un site de jeux et riaddarnajat.com affiche une plateforme d'annonces : réserver par téléphone, e-mail confirmé ou une plateforme connue, jamais par ces liens."
+        },
+        {
+          "title": "Place Jemaa el-Fna au coucher du soleil",
+          "kind": "activity",
+          "place": {
+            "name": "Place Jemaa el-Fna",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6258,
+            "lon": -7.9889
+          },
+          "startTime": "18:00",
+          "durationMin": 150,
+          "note": "Monter sur une terrasse de café pour la vue, puis dîner aux stands du soir. Sacs fermés et téléphone rangé (vols à l'arraché). Refuser poliment photos avec animaux et tatouages au henné non demandés."
+        },
+        {
+          "title": "Nuit au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "21:00",
+          "durationMin": null,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Médina sud : Koutoubia, tombeaux saadiens, palais",
+      "note": "Journée à pied. Tarifs relevés en 2024-2025, à confirmer sur place (environ 70 à 100 MAD par monument).",
+      "stops": [
+        {
+          "title": "Mosquée Koutoubia (extérieur et jardins)",
+          "kind": "activity",
+          "place": {
+            "name": "Mosquée Koutoubia",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6238,
+            "lon": -7.9934
+          },
+          "startTime": "08:30",
+          "durationMin": 30,
+          "note": "Intérieur interdit aux non-musulmans."
+        },
+        {
+          "title": "Tombeaux saadiens",
+          "kind": "activity",
+          "place": {
+            "name": "Tombeaux saadiens",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6173,
+            "lon": -7.9886
+          },
+          "startTime": "09:00",
+          "durationMin": 45,
+          "note": "9 h - 17 h. Arriver à l'ouverture : file d'attente pour la salle aux douze colonnes."
+        },
+        {
+          "title": "Palais El Badi",
+          "kind": "activity",
+          "place": {
+            "name": "Palais El Badi",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6182,
+            "lon": -7.9865
+          },
+          "startTime": "10:00",
+          "durationMin": 75,
+          "note": "9 h - 17 h environ. Monter sur les remparts pour la vue et les cigognes."
+        },
+        {
+          "title": "Mellah et cimetière juif Miaara",
+          "kind": "activity",
+          "place": {
+            "name": "Cimetière juif Miaara",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6203,
+            "lon": -7.9792
+          },
+          "startTime": "11:30",
+          "durationMin": 60,
+          "note": "Ancien quartier juif, marché aux épices du Mellah tout proche. Horaires du cimetière à vérifier (fermé le samedi)."
+        },
+        {
+          "title": "Déjeuner",
+          "kind": "point",
+          "place": {
+            "name": "Place des Ferblantiers",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6198,
+            "lon": -7.9849
+          },
+          "startTime": "12:45",
+          "durationMin": 75,
+          "note": "Nombreux cafés-terrasses autour de la place."
+        },
+        {
+          "title": "Palais de la Bahia",
+          "kind": "activity",
+          "place": {
+            "name": "Palais de la Bahia",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6216,
+            "lon": -7.9819
+          },
+          "startTime": "14:30",
+          "durationMin": 90,
+          "note": "9 h - 17 h selon la plupart des sources (une source signale une fermeture le mardi). Plafonds peints et zelliges. Juste à côté : Dar Si Saïd (musée du tissage et du tapis), rouvert après le séisme de 2023, horaires à vérifier."
+        },
+        {
+          "title": "Nuit au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "19:00",
+          "durationMin": null,
+          "note": "Dîner dans le riad ou en médina."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Médina nord : médersa, souks et hammam",
+      "note": "Dar el Bacha est fermé le lundi (confirmé par la Fondation nationale des musées) : il est placé au jour 6.",
+      "stops": [
+        {
+          "title": "Médersa Ben Youssef",
+          "kind": "activity",
+          "place": {
+            "name": "Médersa Ben Youssef",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.632,
+            "lon": -7.986
+          },
+          "startTime": "09:00",
+          "durationMin": 60,
+          "note": "9 h - 18 h ou 19 h selon les sources. Venir à l'ouverture pour le patio sans foule."
+        },
+        {
+          "title": "Maison de la Photographie",
+          "kind": "activity",
+          "place": {
+            "name": "Maison de la Photographie",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.632,
+            "lon": -7.9844
+          },
+          "startTime": "10:15",
+          "durationMin": 60,
+          "note": "46 rue Ahl Fès. 9 h 30 - 19 h, environ 50 MAD. Thé sur la terrasse avec vue sur la médina."
+        },
+        {
+          "title": "Le Jardin Secret",
+          "kind": "activity",
+          "place": {
+            "name": "Le Jardin Secret",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6309,
+            "lon": -7.9901
+          },
+          "startTime": "11:30",
+          "durationMin": 60,
+          "note": "Environ 100 MAD. Horaires à vérifier (le vendredi ouvre l'après-midi)."
+        },
+        {
+          "title": "Déjeuner méchoui",
+          "kind": "point",
+          "place": {
+            "name": "Chez Lamine Hadj Mustapha",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.627,
+            "lon": -7.9877
+          },
+          "startTime": "12:45",
+          "durationMin": 60,
+          "note": "Ruelle des méchouis (Souk Quessabine), à l'angle nord-est de Jemaa el-Fna. Espèces seulement, venir avant 14 h. Succursale aussi à Guéliz."
+        },
+        {
+          "title": "Souks Semmarine et des teinturiers",
+          "kind": "activity",
+          "place": {
+            "name": "Souk Semmarine",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6279,
+            "lon": -7.9881
+          },
+          "startTime": "14:00",
+          "durationMin": 150,
+          "note": "Négocier en commençant vers un tiers du prix annoncé. Refuser les « guides » improvisés qui proposent de montrer les tanneries."
+        },
+        {
+          "title": "Hammam traditionnel",
+          "kind": "activity",
+          "place": {
+            "name": "Hammam de la Rose",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6317,
+            "lon": -7.9915
+          },
+          "startTime": "17:00",
+          "durationMin": 90,
+          "note": "130 Dar El Bacha (à confirmer). Rituel vers 300 MAD par personne. Réserver la veille ; créneaux parfois séparés hommes et femmes."
+        },
+        {
+          "title": "Nuit au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "19:30",
+          "durationMin": null,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Vallée de l'Ourika et contreforts de l'Atlas",
+      "note": "Excursion avec chauffeur privé ou petit groupe (6 à 8 h aller-retour). Pas de conduite soi-même sur les routes de montagne. Crues soudaines possibles après un orage : écouter le chauffeur et ne pas rester au fond de l'oued si le temps se gâte. Prévoir une veste, il fait plus frais en altitude.",
+      "stops": [
+        {
+          "title": "Départ avec le chauffeur",
+          "kind": "point",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "08:30",
+          "durationMin": 90,
+          "note": "Prise en charge à l'entrée de la médina la plus proche du riad (les voitures n'entrent pas dans les ruelles)."
+        },
+        {
+          "title": "Jardin d'Anima (André Heller)",
+          "kind": "activity",
+          "place": {
+            "name": "Anima Garden",
+            "city": "Ourika",
+            "country": "Maroc",
+            "lat": 31.4013,
+            "lon": -7.8266
+          },
+          "startTime": "10:00",
+          "durationMin": 75,
+          "note": "Jardin d'art sur la route de l'Ourika. Horaires et tarif à vérifier sur le site officiel avant la visite."
+        },
+        {
+          "title": "Cascades de Setti Fatma",
+          "kind": "activity",
+          "place": {
+            "name": "Setti Fatma",
+            "city": "Setti Fatma",
+            "country": "Maroc",
+            "lat": 31.2211,
+            "lon": -7.6712
+          },
+          "startTime": "12:00",
+          "durationMin": 240,
+          "note": "Montée d'environ 2 h aller-retour, rochers glissants : bonnes chaussures. Rester sur le sentier fréquenté, ne pas randonner seul en zone isolée (conseil France Diplomatie). Guide local souvent imposé : fixer le prix avant. Déjeuner de tajine au bord de l'oued."
+        },
+        {
+          "title": "Nuit au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "18:00",
+          "durationMin": null,
+          "note": "Soirée calme après la journée en montagne."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Excursion à Essaouira",
+      "note": "Environ 3 h de route dans chaque sens : longue journée, avec chauffeur privé ou excursion organisée. Si le budget est serré, c'est la journée à supprimer (remplacer par les jardins de l'Agdal et un cours de cuisine). Vent fréquent : prévoir un coupe-vent.",
+      "stops": [
+        {
+          "title": "Départ pour Essaouira",
+          "kind": "point",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "07:30",
+          "durationMin": 150,
+          "note": ""
+        },
+        {
+          "title": "Coopérative d'huile d'argan",
+          "kind": "activity",
+          "place": {
+            "name": "Coopérative d'argan, route d'Essaouira",
+            "city": "Essaouira",
+            "country": "Maroc"
+          },
+          "startTime": "10:00",
+          "durationMin": 30,
+          "note": "Arrêt habituel des chauffeurs. Préférer une coopérative de femmes ; achat non obligatoire. Les chèvres dans les arganiers sont souvent posées là pour les photos."
+        },
+        {
+          "title": "Médina d'Essaouira et place Moulay Hassan",
+          "kind": "activity",
+          "place": {
+            "name": "Place Moulay Hassan",
+            "city": "Essaouira",
+            "country": "Maroc",
+            "lat": 31.5117,
+            "lon": -9.772
+          },
+          "startTime": "11:00",
+          "durationMin": 120,
+          "note": "Médina classée à l'Unesco, ateliers de marqueterie de thuya."
+        },
+        {
+          "title": "Port de pêche et déjeuner de poisson grillé",
+          "kind": "point",
+          "place": {
+            "name": "Port d'Essaouira",
+            "city": "Essaouira",
+            "country": "Maroc",
+            "lat": 31.5084,
+            "lon": -9.7746
+          },
+          "startTime": "13:00",
+          "durationMin": 75,
+          "note": "Choisir son poisson aux étals et le faire griller sur place : demander le prix au kilo avant. Baignade : courants forts, plages rarement surveillées."
+        },
+        {
+          "title": "Skala du port",
+          "kind": "activity",
+          "place": {
+            "name": "Skala du port",
+            "city": "Essaouira",
+            "country": "Maroc",
+            "lat": 31.51,
+            "lon": -9.7736
+          },
+          "startTime": "14:30",
+          "durationMin": 45,
+          "note": "Remparts et canons face à l'océan, environ 60 MAD pour les étrangers (à confirmer)."
+        },
+        {
+          "title": "Retour à Marrakech",
+          "kind": "point",
+          "place": {
+            "name": "Essaouira",
+            "city": "Essaouira",
+            "country": "Maroc",
+            "lat": 31.5118,
+            "lon": -9.7621
+          },
+          "startTime": "16:30",
+          "durationMin": 180,
+          "note": "Éviter de rouler tard de nuit."
+        },
+        {
+          "title": "Nuit au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "19:30",
+          "durationMin": null,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Jardins et musées : Majorelle, Dar el Bacha, Ménara",
+      "note": "Jardin Majorelle : billets en ligne uniquement, avec créneau horaire, à réserver plusieurs jours avant. Le musée Yves Saint Laurent est un billet à part (combiné possible).",
+      "stops": [
+        {
+          "title": "Jardin Majorelle",
+          "kind": "activity",
+          "place": {
+            "name": "Jardin Majorelle",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6415,
+            "lon": -8.0029
+          },
+          "startTime": "08:30",
+          "durationMin": 60,
+          "note": "Site officiel : tous les jours 8 h - 17 h 30, dernière entrée 17 h. Billets uniquement sur tickets.jardinmajorelle.com (les billets des revendeurs ne sont pas acceptés). Environ 150 MAD le jardin, 300 MAD avec les musées berbère et YSL (tarifs non officiels). Option : jardin privé de la Villa Oasis (fermé le mercredi)."
+        },
+        {
+          "title": "Musée Yves Saint Laurent",
+          "kind": "activity",
+          "place": {
+            "name": "Musée Yves Saint Laurent Marrakech",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6425,
+            "lon": -8.0034
+          },
+          "startTime": "09:45",
+          "durationMin": 60,
+          "note": "Juste à côté du jardin, inclus dans le billet combiné acheté sur tickets.jardinmajorelle.com. Horaires du musée à vérifier lors de la réservation."
+        },
+        {
+          "title": "Dar el Bacha - Musée des Confluences",
+          "kind": "activity",
+          "place": {
+            "name": "Dar el Bacha",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6298,
+            "lon": -7.9929
+          },
+          "startTime": "11:15",
+          "durationMin": 90,
+          "note": "Fondation nationale des musées : mardi au dimanche, 10 h - 18 h, fermé le lundi ; 60 DH pour les visiteurs étrangers. Exposition Enki Bilal depuis le 15 octobre 2026 (vérifier si elle dure jusqu'en avril). Le café Bacha attire une longue file : s'y inscrire en arrivant."
+        },
+        {
+          "title": "Pause déjeuner et repos au riad",
+          "kind": "point",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "13:30",
+          "durationMin": 150,
+          "note": "Temps libre, terrasse, derniers achats."
+        },
+        {
+          "title": "Jardins de la Ménara au coucher du soleil",
+          "kind": "activity",
+          "place": {
+            "name": "Jardins de la Ménara",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6141,
+            "lon": -8.0192
+          },
+          "startTime": "17:00",
+          "durationMin": 75,
+          "note": "Bassin et pavillon avec l'Atlas en fond par temps clair. Aller-retour en petit taxi (exiger le compteur)."
+        },
+        {
+          "title": "Dîner d'adieu",
+          "kind": "point",
+          "place": {
+            "name": "Place Jemaa el-Fna",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6258,
+            "lon": -7.9889
+          },
+          "startTime": "19:30",
+          "durationMin": 120,
+          "note": "Restaurant à choisir dans la médina (rooftop ou cuisine marocaine traditionnelle) ; réserver la veille."
+        },
+        {
+          "title": "Nuit au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "22:00",
+          "durationMin": null,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Musées de la médina et coucher de soleil à Agafay",
+      "note": "Journée en plus de l'option C, plus calme. Vendredi : grande prière vers midi, certaines boutiques ferment en début d'après-midi.",
+      "stops": [
+        {
+          "title": "Musée Dar Si Saïd (tissage et tapis)",
+          "kind": "activity",
+          "place": {
+            "name": "Musée Dar Si Saïd",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6234,
+            "lon": -7.9839
+          },
+          "startTime": "10:00",
+          "durationMin": 75,
+          "note": "Fondation nationale des musées : mardi au dimanche 10 h - 18 h, fermé le lundi. Derb El Bahia, Riad Zitoun Jdid, à deux pas du riad. Rouvert après les travaux liés au séisme de 2023. Tarif à vérifier sur place."
+        },
+        {
+          "title": "Musée du patrimoine immatériel de Jemaa el-Fna",
+          "kind": "activity",
+          "place": {
+            "name": "Musée du patrimoine immatériel Jamaâ el-Fna",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6258,
+            "lon": -7.9889
+          },
+          "startTime": "11:30",
+          "durationMin": 60,
+          "note": "Conteurs, musiciens et métiers de la place racontés en musée. Mardi au dimanche 10 h - 18 h, fermé le lundi. Rue Ibn Marine, place Jemaa el-Fna (point GPS : la place)."
+        },
+        {
+          "title": "Déjeuner et repos au riad",
+          "kind": "point",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "12:45",
+          "durationMin": 195,
+          "note": "Couscous du vendredi : la tradition marocaine, à demander au riad ou dans un restaurant de la médina."
+        },
+        {
+          "title": "Désert d'Agafay au coucher du soleil",
+          "kind": "activity",
+          "place": {
+            "name": "Désert d'Agafay",
+            "city": "Agafay",
+            "country": "Maroc",
+            "lat": 31.4374,
+            "lon": -8.1436
+          },
+          "startTime": "16:30",
+          "durationMin": 240,
+          "note": "Désert de pierres à environ 45 min de Marrakech, vue sur l'Atlas. Sortie avec chauffeur ou camp qui organise le transfert (balade à dromadaire ou dîner en option). Retour de nuit avec un chauffeur professionnel uniquement. Prix total à fixer avant."
+        },
+        {
+          "title": "Nuit au riad",
+          "kind": "lodging",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "21:00",
+          "durationMin": null,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "title": "Dernière matinée et retour à Toulouse",
+      "note": "Horaires de vol à remplacer par le vol réservé. Arriver à l'aéroport 2 h avant le départ.",
+      "stops": [
+        {
+          "title": "Dernière balade et achats",
+          "kind": "activity",
+          "place": {
+            "name": "Souk Semmarine",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6279,
+            "lon": -7.9881
+          },
+          "startTime": "09:00",
+          "durationMin": 120,
+          "note": "Changer les derniers dirhams avant de passer la sécurité : le dirham ne s'échange pas hors du Maroc."
+        },
+        {
+          "title": "Transfert vers l'aéroport",
+          "kind": "point",
+          "place": {
+            "name": "Riad Dar Najat",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6241,
+            "lon": -7.9834
+          },
+          "startTime": "11:30",
+          "durationMin": 30,
+          "note": "Transfert du riad ou taxi réservé la veille."
+        },
+        {
+          "title": "Vol Marrakech - Toulouse",
+          "kind": "point",
+          "place": {
+            "name": "Aéroport Marrakech-Ménara",
+            "city": "Marrakech",
+            "country": "Maroc",
+            "lat": 31.6059,
+            "lon": -8.0325
+          },
+          "startTime": "14:00",
+          "durationMin": 160,
+          "note": "Horaire indicatif.",
+          "transport": "plane"
+        },
+        {
+          "title": "Arrivée à Toulouse",
+          "kind": "point",
+          "place": {
+            "name": "Aéroport Toulouse-Blagnac",
+            "city": "Blagnac",
+            "country": "France",
+            "lat": 43.63,
+            "lon": 1.3608
+          },
+          "startTime": "17:40",
+          "durationMin": 30,
+          "note": "Heure de France."
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "category": "before_departure",
+      "label": "Confirmer l'option C (7 nuits, retour le samedi 17 avril) après réception des devis ; comparer avec l'option B",
+      "daysBeforeDeparture": 120
+    },
+    {
+      "category": "before_departure",
+      "label": "Envoyer les questions aux deux riads (prix total 4/6/7 nuits, petit-déjeuner, taxes, annulation, piscine chauffée en avril, transfert offert, travaux)",
+      "daysBeforeDeparture": 120
+    },
+    {
+      "category": "before_departure",
+      "label": "Dar des Arts = Riad Le Clos des Arts (même fiche Expedia, 50 Riad Zitoune Jdid). Contacter par une plateforme connue : leclosdesarts.com redirige vers un site de jeux. Vérifier qu'il est bien ouvert (fermeture signalée en 2025)",
+      "daysBeforeDeparture": 120
+    },
+    {
+      "category": "before_departure",
+      "label": "Dar Najat : obtenir un contact fiable (riaddarnajat.com affiche une plateforme d'annonces), faire confirmer par écrit remise, transfert offert et piscine (non confirmée)",
+      "daysBeforeDeparture": 120
+    },
+    {
+      "category": "before_departure",
+      "label": "Réserver les vols Toulouse-Marrakech (comparer Ryanair, easyJet, Royal Air Maroc, bagage en soute compris)",
+      "daysBeforeDeparture": 100
+    },
+    {
+      "category": "documents",
+      "label": "Vérifier que les deux passeports sont valides pour tout le séjour ; garder le billet retour imprimé pour la police des frontières",
+      "daysBeforeDeparture": 90
+    },
+    {
+      "category": "documents",
+      "label": "Souscrire ou vérifier l'assurance assistance-rapatriement (carte bancaire ou contrat)",
+      "daysBeforeDeparture": 60
+    },
+    {
+      "category": "before_departure",
+      "label": "Réserver les chauffeurs ou excursions Ourika et Essaouira (prix total, véhicule, assurance)",
+      "daysBeforeDeparture": 30
+    },
+    {
+      "category": "before_departure",
+      "label": "Réserver la sortie à Agafay (chauffeur ou camp, transfert retour compris)",
+      "daysBeforeDeparture": 14
+    },
+    {
+      "category": "before_departure",
+      "label": "Réserver le Jardin Majorelle et le musée YSL sur le site officiel",
+      "daysBeforeDeparture": 14
+    },
+    {
+      "category": "documents",
+      "label": "S'inscrire sur Ariane (France Diplomatie) et relire la fiche Maroc",
+      "daysBeforeDeparture": 7
+    },
+    {
+      "category": "before_departure",
+      "label": "Prévenir la banque, prévoir des espèces (euros à changer sur place) et une carte sans frais à l'étranger",
+      "daysBeforeDeparture": 7
+    },
+    {
+      "category": "before_departure",
+      "label": "Vérifier l'heure légale au Maroc en avril 2027 et le décalage avec la France",
+      "daysBeforeDeparture": 7
+    },
+    {
+      "category": "health",
+      "label": "Crème solaire, chapeau, antidiarrhéique et désinfectant pour les mains",
+      "daysBeforeDeparture": 3
+    },
+    {
+      "category": "luggage",
+      "label": "Chaussures de marche pour l'Ourika, veste et coupe-vent pour l'Atlas et Essaouira",
+      "daysBeforeDeparture": 2
+    },
+    {
+      "category": "luggage",
+      "label": "Tenue couvrant épaules et genoux pour la médina ; sac fermé porté devant",
+      "daysBeforeDeparture": 2
+    },
+    {
+      "category": "documents",
+      "label": "Imprimer ou télécharger les réservations et l'adresse du riad en arabe/français pour le taxi",
+      "daysBeforeDeparture": 1
+    },
+    {
+      "category": "documents",
+      "label": "À l'arrivée : vérifier le tampon d'entrée sur le passeport ; circuler avec une photocopie",
+      "daysBeforeDeparture": 0
+    },
+    {
+      "category": "before_departure",
+      "label": "Ne jamais donner d'empreinte bancaire à une « agence » qui démarche sur place (arnaque signalée à Marrakech)",
+      "daysBeforeDeparture": 1
+    }
+  ],
+  "budget": [
+    {
+      "category": "flight",
+      "label": "Vols A/R Toulouse-Marrakech avec bagage, retour un samedi (estimation vacances scolaires, à remplacer par le prix réel)",
+      "amount": 220,
+      "currency": "EUR",
+      "mode": "per_person"
+    },
+    {
+      "category": "lodging",
+      "label": "Riad 7 nuits, chambre double, petit-déjeuner (estimation : environ 300 € annoncés pour 4 nuits, non confirmé)",
+      "amount": 525,
+      "currency": "EUR",
+      "mode": "fixed"
+    },
+    {
+      "category": "lodging",
+      "label": "Taxe de séjour (montant à confirmer)",
+      "amount": 30,
+      "currency": "EUR",
+      "mode": "fixed"
+    },
+    {
+      "category": "food",
+      "label": "Déjeuners et dîners",
+      "amount": 35,
+      "currency": "EUR",
+      "mode": "per_person_per_day"
+    },
+    {
+      "category": "local_transport",
+      "label": "Transferts aéroport et petits taxis",
+      "amount": 50,
+      "currency": "EUR",
+      "mode": "fixed"
+    },
+    {
+      "category": "activity",
+      "label": "Excursion Ourika avec chauffeur privé (estimation)",
+      "amount": 80,
+      "currency": "EUR",
+      "mode": "fixed"
+    },
+    {
+      "category": "activity",
+      "label": "Excursion Essaouira avec chauffeur privé (estimation)",
+      "amount": 120,
+      "currency": "EUR",
+      "mode": "fixed"
+    },
+    {
+      "category": "activity",
+      "label": "Entrées monuments, jardins et musées (Majorelle et YSL compris)",
+      "amount": 80,
+      "currency": "EUR",
+      "mode": "per_person"
+    },
+    {
+      "category": "activity",
+      "label": "Coucher de soleil à Agafay avec transfert (estimation)",
+      "amount": 45,
+      "currency": "EUR",
+      "mode": "per_person"
+    },
+    {
+      "category": "activity",
+      "label": "Hammam traditionnel",
+      "amount": 30,
+      "currency": "EUR",
+      "mode": "per_person"
+    },
+    {
+      "category": "contingency",
+      "label": "Imprévus et pourboires",
+      "amount": 150,
+      "currency": "EUR",
+      "mode": "fixed"
+    }
+  ]
+}
