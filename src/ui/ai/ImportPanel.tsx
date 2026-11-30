@@ -9,6 +9,7 @@ import { useSave } from '../common/useSave';
 import { briefFromPrevious, emptyBrief } from './questionnaireSteps';
 
 const MAX_FILE_BYTES = 2_000_000;
+const MAX_PASTE_CHARS = 200_000;
 const RELAY_PHRASE = 'Avec Carnet de route, importe ce voyage (fichier joint) du JJ/MM au JJ/MM.';
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -75,14 +76,20 @@ function Recognized({ file }: { file: Recognized }) {
   );
 }
 
+type Source = 'file' | 'paste';
+
 export function ImportPanel() {
+  const online = useOnline();
   const [result, setResult] = useState<ImportedFile | null>(null);
+  const [source, setSource] = useState<Source>('file');
   const [readError, setReadError] = useState(false);
+  const [pasted, setPasted] = useState('');
   const [key, setKey] = useState(0);
 
   async function onFile(f: File | undefined) {
     setResult(null);
     setReadError(false);
+    setSource('file');
     if (!f) return;
     if (f.size > MAX_FILE_BYTES) {
       setResult({ kind: 'unknown', reason: 'Le fichier est trop volumineux.' });
@@ -96,21 +103,41 @@ export function ImportPanel() {
     }
   }
 
+  function onAnalyze(e: FormEvent) {
+    e.preventDefault();
+    setReadError(false);
+    setSource('paste');
+    setResult(parseImportedFile(pasted));
+    setKey((k) => k + 1);
+  }
+
+  const what = source === 'paste' ? 'contenu' : 'fichier';
+
   return (
     <main className="page">
       <div className="page-head">
-        <h1>Importer un fichier</h1>
+        <h1>Importer un voyage</h1>
         <Link to="/">Mes voyages</Link>
       </div>
-      <p className="muted">Choisis un itinéraire (.json, .txt ou .md) venant de Claude ou d’une autre IA. Je le convertis quand je le reconnais.</p>
+      <p className="muted">Choisis un fichier (.json, .txt ou .md) ou colle directement le contenu d’un itinéraire venant de Claude ou d’une autre IA. Je le convertis quand je le reconnais.</p>
       <label className="field">Fichier à importer
         <input type="file" accept=".json,.txt,.md,application/json,text/plain" onChange={(e) => void onFile(e.target.files?.[0])} />
       </label>
+      <form className="form import-paste" onSubmit={onAnalyze}>
+        <p className="muted">…ou colle le contenu ici</p>
+        <label>
+          Contenu à coller
+          <textarea rows={8} maxLength={MAX_PASTE_CHARS} value={pasted} onChange={(e) => setPasted(e.target.value)} placeholder="Colle ici le JSON ou le texte de l’itinéraire" />
+        </label>
+        <div className="form-actions">
+          <button type="submit" className="btn" disabled={!pasted.trim() || !online}>Analyser le contenu collé</button>
+        </div>
+      </form>
       {readError && <p role="alert" className="save-error">Impossible de lire ce fichier.</p>}
       {result && result.kind !== 'unknown' && <Recognized key={key} file={result} />}
       {result?.kind === 'unknown' && (
         <section className="card notice" role="status">
-          <h2>Je ne reconnais pas ce fichier.</h2>
+          <h2>Je ne reconnais pas ce {what}.</h2>
           <p className="muted">{result.reason}</p>
           <p>
             Ouvre <a href="https://claude.ai/new" target="_blank" rel="noreferrer noopener">claude.ai</a> avec le connecteur Carnet de route,

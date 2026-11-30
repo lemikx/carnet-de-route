@@ -130,7 +130,7 @@ export function TripsPage() {
               Créer avec l’IA
             </button>
             <button className="btn" onClick={() => navigate('/ia/importer')} disabled={!online}>
-              Importer un fichier
+              Importer un voyage
             </button>
           </div>
         )}

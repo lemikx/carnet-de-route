@@ -81,6 +81,7 @@ p { margin: 0.4em 0; }
 .form label, .field { display: flex; flex-direction: column; gap: 4px; font-size: 0.9rem; color: var(--muted); flex: 1; min-width: 0; }
 .row { display: flex; gap: 12px; flex-wrap: wrap; }
 .row > * { flex: 1 1 140px; }
+.import-paste textarea { width: 100%; max-width: 100%; box-sizing: border-box; resize: vertical; }
 .form-actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
 .field-error { color: var(--danger); font-size: 0.9rem; }
 .checkbox { flex-direction: row !important; align-items: center; gap: 8px !important; color: var(--text) !important; }
