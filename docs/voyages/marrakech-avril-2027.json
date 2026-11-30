@@ -197,7 +197,7 @@
           },
           "startTime": "14:30",
           "durationMin": 90,
-          "note": "9 h - 17 h selon la plupart des sources (une source signale une fermeture le mardi). Plafonds peints et zelliges."
+          "note": "9 h - 17 h selon la plupart des sources (une source signale une fermeture le mardi). Plafonds peints et zelliges. Juste à côté : Dar Si Saïd (musée du tissage et du tapis), rouvert après le séisme de 2023, horaires à vérifier."
         },
         {
           "title": "Nuit au riad",
@@ -218,7 +218,7 @@
     {
       "day": 3,
       "title": "Médina nord : médersa, souks et hammam",
-      "note": "Dar el Bacha est fermé le lundi : il est placé au jour 6.",
+      "note": "Dar el Bacha est fermé le lundi (confirmé par la Fondation nationale des musées) : il est placé au jour 6.",
       "stops": [
         {
           "title": "Médersa Ben Youssef",
@@ -503,7 +503,7 @@
           },
           "startTime": "08:30",
           "durationMin": 60,
-          "note": "Ouvre vers 8 h - 8 h 30. Premier créneau conseillé pour éviter la foule. Acheter uniquement sur le site officiel (revendeurs signalés)."
+          "note": "Site officiel : tous les jours 8 h - 17 h 30, dernière entrée 17 h. Billets uniquement sur tickets.jardinmajorelle.com (les billets des revendeurs ne sont pas acceptés). Environ 150 MAD le jardin, 300 MAD avec les musées berbère et YSL (tarifs non officiels). Option : jardin privé de la Villa Oasis (fermé le mercredi)."
         },
         {
           "title": "Musée Yves Saint Laurent",
@@ -517,7 +517,7 @@
           },
           "startTime": "09:45",
           "durationMin": 60,
-          "note": "Juste à côté du jardin. Jours de fermeture à vérifier lors de la réservation."
+          "note": "Juste à côté du jardin, inclus dans le billet combiné acheté sur tickets.jardinmajorelle.com. Horaires du musée à vérifier lors de la réservation."
         },
         {
           "title": "Dar el Bacha - Musée des Confluences",
@@ -531,7 +531,7 @@
           },
           "startTime": "11:15",
           "durationMin": 90,
-          "note": "Mardi au dimanche, 10 h - 18 h, fermé le lundi. 60 à 70 MAD. Le café Bacha (cafés anciens) attire une longue file : venir tôt ou s'y inscrire en arrivant."
+          "note": "Fondation nationale des musées : mardi au dimanche, 10 h - 18 h, fermé le lundi ; 60 DH pour les visiteurs étrangers. Exposition Enki Bilal depuis le 15 octobre 2026 (vérifier si elle dure jusqu'en avril). Le café Bacha attire une longue file : s'y inscrire en arrivant."
         },
         {
           "title": "Pause déjeuner et repos au riad",
@@ -801,7 +801,7 @@
     {
       "category": "activity",
       "label": "Entrées monuments, jardins et musées (Majorelle et YSL compris)",
-      "amount": 65,
+      "amount": 80,
       "currency": "EUR",
       "mode": "per_person"
     },
