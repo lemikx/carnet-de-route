@@ -115,4 +115,71 @@ describe('ImportPanel', () => {
     expect(await screen.findByText(/<img src=x onerror=alert\(1\)>/)).toBeInTheDocument();
     expect(container.querySelector('img')).toBeNull();
   });
+
+  describe('contenu collé', () => {
+    const paste = async (u: ReturnType<typeof userEvent.setup>, content: string) => {
+      await u.click(screen.getByLabelText('Contenu à coller'));
+      await u.paste(content);
+    };
+    const analyze = (u: ReturnType<typeof userEvent.setup>) => u.click(screen.getByRole('button', { name: 'Analyser le contenu collé' }));
+
+    it('zone vide : bouton désactivé ; plafond de 200 000 caractères', async () => {
+      const { u } = setup();
+      expect(screen.getByRole('button', { name: 'Analyser le contenu collé' })).toBeDisabled();
+      expect(screen.getByLabelText('Contenu à coller')).toHaveAttribute('maxlength', '200000');
+      await paste(u, '   ');
+      expect(screen.getByRole('button', { name: 'Analyser le contenu collé' })).toBeDisabled();
+      await paste(u, 'x');
+      expect(screen.getByRole('button', { name: 'Analyser le contenu collé' })).toBeEnabled();
+    });
+
+    it('JSON v1 collé : résumé, brouillon créé, navigation', async () => {
+      const { repo, u } = setup();
+      await paste(u, JSON.stringify(ITINERARY_FIXTURE));
+      await analyze(u);
+      expect(await screen.findByText(/3 jours, 5 étapes/)).toBeInTheDocument();
+      await u.type(screen.getByLabelText('Date de départ'), '2030-03-01');
+      await u.type(screen.getByLabelText('Date de retour'), '2030-03-03');
+      await u.click(screen.getByRole('button', { name: 'Créer le brouillon' }));
+      await waitFor(() => expect(screen.getByTestId('where').textContent).toMatch(/^\/ia\/[^/]+$/));
+      const drafts = await repo.listDrafts();
+      expect(drafts).toHaveLength(1);
+      expect(drafts[0].stage).toBe('itinerary_received');
+      expect(screen.getByTestId('where').textContent).toBe(`/ia/${drafts[0].id}`);
+    });
+
+    it('JSON étranger collé : converti, dates et destination pré-remplies', async () => {
+      const { u } = setup();
+      await paste(u, foreign);
+      await analyze(u);
+      expect(await screen.findByText(/converti depuis un autre format/)).toBeInTheDocument();
+      expect(screen.getByLabelText('Date de départ')).toHaveValue('2030-05-10');
+      expect(screen.getByLabelText('Date de retour')).toHaveValue('2030-05-11');
+      expect(screen.getByLabelText('Destination')).toHaveValue('Lisbon');
+    });
+
+    it('texte libre collé : « Je ne reconnais pas ce contenu. » et phrase pour Claude', async () => {
+      const { repo, u } = setup();
+      await paste(u, 'Jour 1 : Louvre\nJour 2 : Versailles');
+      await analyze(u);
+      expect(await screen.findByText('Je ne reconnais pas ce contenu.')).toBeInTheDocument();
+      expect(screen.queryByText('Je ne reconnais pas ce fichier.')).toBeNull();
+      expect(screen.getByText(/Avec Carnet de route, importe ce voyage/)).toBeInTheDocument();
+      expect(screen.queryByRole('button', { name: 'Créer le brouillon' })).toBeNull();
+      expect(await repo.listDrafts()).toEqual([]);
+    });
+
+    it('un nouveau résultat remplace le précédent (collage puis fichier, et inversement)', async () => {
+      const { u } = setup();
+      await paste(u, JSON.stringify(ITINERARY_FIXTURE));
+      await analyze(u);
+      expect(await screen.findByText(/3 jours, 5 étapes/)).toBeInTheDocument();
+      await choose(u, 'Jour 1 : Louvre', 'plan.txt');
+      expect(await screen.findByText('Je ne reconnais pas ce fichier.')).toBeInTheDocument();
+      expect(screen.queryByText(/3 jours, 5 étapes/)).toBeNull();
+      await analyze(u);
+      expect(await screen.findByText(/3 jours, 5 étapes/)).toBeInTheDocument();
+      expect(screen.queryByText('Je ne reconnais pas ce fichier.')).toBeNull();
+    });
+  });
 });

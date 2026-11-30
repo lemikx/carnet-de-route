@@ -104,7 +104,7 @@ test('import d’un fichier JSON d’une autre IA : contrôle puis voyage créé
     ],
   };
   await page.goto('./');
-  await page.getByRole('button', { name: 'Importer un fichier' }).click();
+  await page.getByRole('button', { name: 'Importer un voyage' }).click();
   await page.getByLabel('Fichier à importer').setInputFiles({ name: 'chatgpt.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(foreign)) });
   await expect(page.getByText('2 jours, 3 étapes', { exact: false })).toBeVisible();
   await expect(page.getByLabel('Date de départ')).toHaveValue('2030-05-10');
@@ -116,4 +116,31 @@ test('import d’un fichier JSON d’une autre IA : contrôle puis voyage créé
   await expect(page.getByText('Tour de Belém').first()).toBeVisible();
   await page.goto('./');
   await expect(page.getByRole('link', { name: /Lisbonne escale/ })).toBeVisible();
+});
+
+test('import par collage d’un JSON d’une autre IA : analyse, brouillon puis voyage créé', async ({ page }) => {
+  const foreign = {
+    trip: 'Porto collé',
+    startDate: '2030-06-10',
+    endDate: '2030-06-11',
+    days: [
+      { date: '2030-06-10', activities: [{ time: '9:30', name: 'Tour Clérigos', location: { name: 'Torre dos Clérigos', lat: 41.1458, lng: -8.6146 }, duration: '2h' }, 'Pastéis de nata'] },
+      { date: '2030-06-11', activities: [{ heure: '14h', titre: 'Quartier Ribeira', duree: '1h30' }] },
+    ],
+  };
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Importer un voyage' }).click();
+  await expect(page.getByRole('button', { name: 'Analyser le contenu collé' })).toBeDisabled();
+  await page.getByLabel('Contenu à coller').fill(JSON.stringify(foreign));
+  await page.getByRole('button', { name: 'Analyser le contenu collé' }).click();
+  await expect(page.getByText('2 jours, 3 étapes', { exact: false })).toBeVisible();
+  await expect(page.getByLabel('Date de départ')).toHaveValue('2030-06-10');
+  await page.getByRole('button', { name: 'Créer le brouillon' }).click();
+  await expect(page.getByText('2 jours, 3 étapes')).toBeVisible();
+  await page.getByRole('button', { name: 'Créer le voyage' }).click();
+  await page.getByRole('link', { name: 'Ouvrir le voyage' }).click();
+  await expect(page.getByRole('heading', { name: 'Porto collé' })).toBeVisible();
+  await expect(page.getByText('Tour Clérigos').first()).toBeVisible();
+  await page.goto('./');
+  await expect(page.getByRole('link', { name: /Porto collé/ })).toBeVisible();
 });
